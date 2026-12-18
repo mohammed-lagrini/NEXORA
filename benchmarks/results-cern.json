@@ -1,0 +1,406 @@
+{
+  "measured_at_utc": "2026-12-17T22:58:06.072965+00:00",
+  "scope": "Fixed editorial historical catalog, narrow CERN query as a negative control for irrelevant records.",
+  "request": {
+    "query": "Find CERN student computing research internships",
+    "mode": "historical"
+  },
+  "runs": [
+    {
+      "wall_seconds": 1.01376,
+      "status": "completed",
+      "metrics": {
+        "relevant": 2,
+        "emitted": 2,
+        "expected": 2,
+        "duplicate_rows": 0,
+        "missed": [],
+        "unexpected": [],
+        "official_links_unique": 3,
+        "emitted_claims": 5,
+        "supported_claims": 5,
+        "unsupported_assertions": 0,
+        "unscored_assertions": 0,
+        "unknown_or_conflicting_claims": 0,
+        "deadline_correct": 2,
+        "deadline_cases": 2,
+        "eligibility_correct": 2,
+        "eligibility_cases": 2
+      },
+      "checks": [
+        {
+          "id": "cern-openlab-2027",
+          "deadline": {
+            "actual": "2027-01-21T23:59:00+01:00",
+            "expected": "2027-01-21T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Not eligible",
+            "expected": "Not eligible",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": {
+            "actual": "2026-01-26T23:59:00+01:00",
+            "expected": "2026-01-26T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Closed",
+            "expected": "Closed",
+            "match": true
+          }
+        }
+      ],
+      "evaluated_output": [
+        {
+          "id": "cern-openlab-2027",
+          "deadline": "2027-01-21T23:59:00+01:00",
+          "eligibility": "Not eligible",
+          "sources": [
+            {
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 call lists 21 January 2027 at 23:59 Geneva time.",
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "Applicants are Bachelor or Master students with a computing background and must have completed at least six semesters by summer 2027.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "The FAQ gives a CHF 94 daily scholarship after tax and a separate travel allowance paid after the stay.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": "2026-01-26T23:59:00+01:00",
+          "eligibility": "Closed",
+          "sources": [
+            {
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2026 application deadline was 26 January 2026, 23:59 Geneva time (CET).",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "programme",
+              "text": "Students take part in computing research and attend lectures by CERN computing experts.",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        }
+      ],
+      "event_count": 10,
+      "elapsed_ms_reported_by_engine": 1004,
+      "inference": "deterministic (no model)"
+    },
+    {
+      "wall_seconds": 1.022277,
+      "status": "completed",
+      "metrics": {
+        "relevant": 2,
+        "emitted": 2,
+        "expected": 2,
+        "duplicate_rows": 0,
+        "missed": [],
+        "unexpected": [],
+        "official_links_unique": 3,
+        "emitted_claims": 5,
+        "supported_claims": 5,
+        "unsupported_assertions": 0,
+        "unscored_assertions": 0,
+        "unknown_or_conflicting_claims": 0,
+        "deadline_correct": 2,
+        "deadline_cases": 2,
+        "eligibility_correct": 2,
+        "eligibility_cases": 2
+      },
+      "checks": [
+        {
+          "id": "cern-openlab-2027",
+          "deadline": {
+            "actual": "2027-01-21T23:59:00+01:00",
+            "expected": "2027-01-21T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Not eligible",
+            "expected": "Not eligible",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": {
+            "actual": "2026-01-26T23:59:00+01:00",
+            "expected": "2026-01-26T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Closed",
+            "expected": "Closed",
+            "match": true
+          }
+        }
+      ],
+      "evaluated_output": [
+        {
+          "id": "cern-openlab-2027",
+          "deadline": "2027-01-21T23:59:00+01:00",
+          "eligibility": "Not eligible",
+          "sources": [
+            {
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 call lists 21 January 2027 at 23:59 Geneva time.",
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "Applicants are Bachelor or Master students with a computing background and must have completed at least six semesters by summer 2027.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "The FAQ gives a CHF 94 daily scholarship after tax and a separate travel allowance paid after the stay.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": "2026-01-26T23:59:00+01:00",
+          "eligibility": "Closed",
+          "sources": [
+            {
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2026 application deadline was 26 January 2026, 23:59 Geneva time (CET).",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "programme",
+              "text": "Students take part in computing research and attend lectures by CERN computing experts.",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        }
+      ],
+      "event_count": 10,
+      "elapsed_ms_reported_by_engine": 1004,
+      "inference": "deterministic (no model)"
+    },
+    {
+      "wall_seconds": 1.012072,
+      "status": "completed",
+      "metrics": {
+        "relevant": 2,
+        "emitted": 2,
+        "expected": 2,
+        "duplicate_rows": 0,
+        "missed": [],
+        "unexpected": [],
+        "official_links_unique": 3,
+        "emitted_claims": 5,
+        "supported_claims": 5,
+        "unsupported_assertions": 0,
+        "unscored_assertions": 0,
+        "unknown_or_conflicting_claims": 0,
+        "deadline_correct": 2,
+        "deadline_cases": 2,
+        "eligibility_correct": 2,
+        "eligibility_cases": 2
+      },
+      "checks": [
+        {
+          "id": "cern-openlab-2027",
+          "deadline": {
+            "actual": "2027-01-21T23:59:00+01:00",
+            "expected": "2027-01-21T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Not eligible",
+            "expected": "Not eligible",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": {
+            "actual": "2026-01-26T23:59:00+01:00",
+            "expected": "2026-01-26T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Closed",
+            "expected": "Closed",
+            "match": true
+          }
+        }
+      ],
+      "evaluated_output": [
+        {
+          "id": "cern-openlab-2027",
+          "deadline": "2027-01-21T23:59:00+01:00",
+          "eligibility": "Not eligible",
+          "sources": [
+            {
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 call lists 21 January 2027 at 23:59 Geneva time.",
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "Applicants are Bachelor or Master students with a computing background and must have completed at least six semesters by summer 2027.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "The FAQ gives a CHF 94 daily scholarship after tax and a separate travel allowance paid after the stay.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": "2026-01-26T23:59:00+01:00",
+          "eligibility": "Closed",
+          "sources": [
+            {
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2026 application deadline was 26 January 2026, 23:59 Geneva time (CET).",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "programme",
+              "text": "Students take part in computing research and attend lectures by CERN computing experts.",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        }
+      ],
+      "event_count": 10,
+      "elapsed_ms_reported_by_engine": 1004,
+      "inference": "deterministic (no model)"
+    }
+  ],
+  "server_profile_mode": null,
+  "median_wall_seconds": 1.01376,
+  "method": "POST to terminal session, includes localhost and polling; not end-to-end user time"
+}

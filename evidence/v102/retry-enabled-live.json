@@ -1,0 +1,219 @@
+{
+  "method": "Actual live app HTTP entrypoint, no injected fixtures",
+  "runs": [
+    {
+      "query": "Find currently open AI hackathons in Morocco. Retrieve official sources and verify application deadlines.",
+      "status": "completed",
+      "mode": "live",
+      "elapsed_ms": 10569,
+      "inference": "local model + deterministic verification",
+      "inference_details": {
+        "provider": "local",
+        "model": "SmolLM2-135M-Instruct",
+        "attempts": [
+          {
+            "provider": "local",
+            "state": "success"
+          }
+        ],
+        "fallbacks": [],
+        "cost_usd": 0,
+        "token_usage": {},
+        "live_verified": false,
+        "latency_ms": 1963
+      },
+      "evidence_assist": {
+        "provider": null,
+        "model": null,
+        "status": "disabled",
+        "attempts": [],
+        "live_verified": false,
+        "advisory_only": true,
+        "cost_usd": null,
+        "latency_ms": 0
+      },
+      "research_stats": {
+        "retrieved_count": 6,
+        "verified_count": 3,
+        "candidate_count": 3,
+        "diagnostics": [
+          "Evidence assist: disabled; source facts and deterministic gates are unchanged."
+        ],
+        "fixture": false,
+        "source_count": 6
+      },
+      "discovery_sources": [
+        {
+          "url": "https://aicommunitydays.ai/hackathon/africa",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:24:23.598147+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://aicommunitydays.ai/hackathon",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:24:23.604819+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://aisec.uca.ma/hackathon/index.html",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:24:23.606739+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://alliance-access.com/ai-fintech-hackathon",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:24:23.609238+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://data.gov.ma/index.php/fr/actualites",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:24:23.616336+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://aicommunitydays.ai/hackathon/morocco",
+          "kind": "official organizer",
+          "observed_on": "2026-12-18T17:24:25.155266+00:00",
+          "provenance": "live organizer page"
+        }
+      ],
+      "discovery_failures": [],
+      "discovery_transport": "operator_https_proxy",
+      "search_stats": {
+        "providers": [
+          "github",
+          "hacker-news"
+        ],
+        "request_count": 2,
+        "completed_count": 2,
+        "lead_count": 13,
+        "admitted_count": 0,
+        "official_lead_fetches": 0
+      },
+      "excluded_count": 0,
+      "error": null,
+      "results": [
+        {
+          "id": "live-e6913c58e4e167881ae9aee1",
+          "title": "AICD Global Hackathon 2027 — Morocco",
+          "url": "https://aicommunitydays.ai/hackathon/morocco",
+          "deadline": "2027-01-05T23:59:00+01:00",
+          "deadline_status": "OPEN",
+          "eligibility": "Needs review",
+          "provenance": "Live official source",
+          "recommendation": "VERIFY",
+          "cost": "No participation fee reported by organizer.",
+          "sources": [
+            {
+              "url": "https://aicommunitydays.ai/hackathon/morocco",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:25.155266+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:23.604819+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Call for teams Tue 1 Dec 2026 to Tue 5 Jan 2027",
+              "url": "https://aicommunitydays.ai/hackathon/morocco",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:25.155266+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "field": "deadline",
+              "text": "Tue 5 Jan 2027, 23:59 Paris | Call for teams closes",
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:23.604819+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "field": "cost",
+              "text": "2 to 5 people, no fee",
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:23.604819+00:00",
+              "provenance": "Live official source"
+            }
+          ]
+        }
+      ],
+      "uncertain_results": [
+        {
+          "id": "live-28b5bc0fcc0f390978ee73f1",
+          "title": "Ai Fintech Hackathon | Alliance Access - El Jadida | Consult",
+          "url": "https://alliance-access.com/ai-fintech-hackathon",
+          "deadline": null,
+          "deadline_status": "UNKNOWN",
+          "eligibility": "Needs review",
+          "provenance": "Live official source",
+          "recommendation": "VERIFY",
+          "cost": null,
+          "sources": [
+            {
+              "url": "https://alliance-access.com/ai-fintech-hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:23.609238+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "Ai Fintech Hackathon | Alliance Access - El Jadida | Consult Ai Fintech Hackathon on Alliance Access - El Jadida | Consulting, Formation & Travail.",
+              "url": "https://alliance-access.com/ai-fintech-hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:23.609238+00:00",
+              "provenance": "Live official source",
+              "excerpt_abbreviated": true
+            }
+          ]
+        },
+        {
+          "id": "live-5806f6e191fcecf340b91ae0",
+          "title": "Hack THE Intelligence",
+          "url": "https://aisec.uca.ma/hackathon/index.html",
+          "deadline": null,
+          "deadline_status": "UNKNOWN",
+          "eligibility": "Needs review",
+          "provenance": "Live official source",
+          "recommendation": "VERIFY",
+          "cost": null,
+          "sources": [
+            {
+              "url": "https://aisec.uca.ma/hackathon/index.html",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:23.606739+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "AISEC 2027 The future rises from Sahara dunes 0% Home About Jury Tracks Participate Register Now Hack THE Intelligence As part of the AISEC International",
+              "url": "https://aisec.uca.ma/hackathon/index.html",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:24:23.606739+00:00",
+              "provenance": "Live official source",
+              "excerpt_abbreviated": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "saved",
+    "local_only": true
+  }
+}

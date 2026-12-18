@@ -1,0 +1,27 @@
+test_cache_and_potential_conflict (backend_test.Core.test_cache_and_potential_conflict) ... ok
+test_cancel_retry (backend_test.Core.test_cancel_retry) ... ok
+test_eligibility_unknown_and_blocker (backend_test.Core.test_eligibility_unknown_and_blocker) ... ok
+test_five_real_stages_and_citations (backend_test.Core.test_five_real_stages_and_citations) ... ok
+test_go_is_limited_to_preparing_not_submitting (backend_test.Core.test_go_is_limited_to_preparing_not_submitting) ... ok
+test_human_decisions_separate_and_persist (backend_test.Core.test_human_decisions_separate_and_persist) ... ok
+test_model_is_advisory_not_source_grounding (backend_test.Core.test_model_is_advisory_not_source_grounding) ... ok
+test_no_fallback_on_network_failure (backend_test.Core.test_no_fallback_on_network_failure) ... ok
+test_profile_validation (backend_test.Core.test_profile_validation) ... ok
+test_timezone_and_closed (backend_test.Core.test_timezone_and_closed) ... ok
+test_real_entrypoint_and_same_origin_write (backend_test.HTTP.test_real_entrypoint_and_same_origin_write) ... ok
+test_allowlist_and_private_address_classification (backend_test.InputSecurity.test_allowlist_and_private_address_classification) ... ok
+test_extract_visible_plain_text (backend_test.InputSecurity.test_extract_visible_plain_text) ... ok
+test_multiple_deadline_date_candidates (backend_test.InputSecurity.test_multiple_deadline_date_candidates) ... ok
+test_fallback_on_invalid_and_timeout (model_test.ModelTests.test_fallback_on_invalid_and_timeout) ... ok
+test_unconfigured_never_invokes_node (model_test.ModelTests.test_unconfigured_never_invokes_node) ... ok
+test_validate_model_envelope (model_test.ModelTests.test_validate_model_envelope) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.727s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

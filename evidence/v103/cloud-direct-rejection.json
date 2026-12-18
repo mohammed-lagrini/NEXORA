@@ -1,0 +1,72 @@
+{
+  "transport": "direct_public_ip_pinned",
+  "retrieved_count": 0,
+  "candidate_count": 0,
+  "search_stats": {
+    "providers": [],
+    "request_count": 0,
+    "completed_count": 0,
+    "lead_count": 0,
+    "admitted_count": 0,
+    "search_only_candidates": 0,
+    "official_lead_fetches": 0
+  },
+  "sources": [],
+  "failures": [
+    {
+      "url": "https://aicommunitydays.ai/robots.txt",
+      "phase": "robots",
+      "code": "DNS_FAILED"
+    },
+    {
+      "url": "https://aisec.uca.ma/robots.txt",
+      "phase": "robots",
+      "code": "DNS_FAILED"
+    },
+    {
+      "url": "https://alliance-access.com/robots.txt",
+      "phase": "robots",
+      "code": "DNS_FAILED"
+    },
+    {
+      "url": "https://data.gov.ma/robots.txt",
+      "phase": "robots",
+      "code": "DNS_FAILED"
+    },
+    {
+      "url": "https://aicommunitydays.ai/hackathon/africa",
+      "phase": "source",
+      "code": "ROBOTS_UNAVAILABLE"
+    },
+    {
+      "url": "https://aicommunitydays.ai/hackathon",
+      "phase": "source",
+      "code": "ROBOTS_UNAVAILABLE"
+    },
+    {
+      "url": "https://aicommunitydays.ai/events/aicd-global-hackathon-2027",
+      "phase": "source",
+      "code": "ROBOTS_UNAVAILABLE"
+    },
+    {
+      "url": "https://aisec.uca.ma/",
+      "phase": "source",
+      "code": "ROBOTS_UNAVAILABLE"
+    },
+    {
+      "url": "https://aisec.uca.ma/hackathon/index.html",
+      "phase": "source",
+      "code": "ROBOTS_UNAVAILABLE"
+    },
+    {
+      "url": "https://alliance-access.com/ai-fintech-hackathon",
+      "phase": "source",
+      "code": "ROBOTS_UNAVAILABLE"
+    },
+    {
+      "url": "https://data.gov.ma/index.php/fr/actualites",
+      "phase": "source",
+      "code": "ROBOTS_UNAVAILABLE"
+    }
+  ]
+}

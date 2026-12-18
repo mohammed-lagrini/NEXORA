@@ -1,0 +1,3 @@
+# Asset credits
+
+Original NEXORA vector identity, 3D-effect emblem, orbital elements, mountain illustration and layout were authored for this implementation. The landing horizon is an original reprojection, light treatment and WebP render from [NASA Earth Observatory, Earth at Night/Black Marble: Flat Maps](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/); source NASA Earth Observatory images by Joshua Stevens using Suomi NPP VIIRS data from Miguel Román, NASA GSFC. The approved customer design is used as a private QA comparison, not a runtime background or HTML mockup. No organizer endorsement is implied.

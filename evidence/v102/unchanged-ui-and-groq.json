@@ -1,0 +1,11 @@
+{
+  "frontend/app.js": "a9eaeadda0b6cc6d1d5751152f98fdc9ddec87b0225975ab462af798e01a3339",
+  "frontend/assets/emblem.svg": "ce8bfa6ca3204b934a819abc4adc38e7f4ca5520c87d46ad9a492943c1e4cf24",
+  "frontend/assets/horizon.webp": "ef8d96e22404d0c77522643cac5286f9e388e8278388098904998e175a040dfb",
+  "frontend/assets/mountains.svg": "b3c6e6d4489cb30847414086f9aed6d5ad063d943d7aaf4aff14686ff4980234",
+  "frontend/assets/nexora-demo.webm": "fe06c00180c92d946a6a45c0ac2d0133f1e2543b461f71886d2ec3aa01df0d05",
+  "frontend/index.html": "0e25bfbb93af7a201723a15c3a022aee8fd5d650e8e224d3c41390c59be115f6",
+  "frontend/reference-scale.css": "bbc5b6bd3ce2ac491382e5a981b07a71aac5c9296c3e90b447638d7861801c04",
+  "frontend/style.css": "e37f550cf77e5e48e4eb5d58b7d0ea20488e6ff796698c5c68f692ba912ebfed",
+  "backend/providers.py": "81da6533ecc886a983f17ca1c75ddff898dbec5cbaf1fa4270dc3efbec1e7726"
+}

@@ -1,0 +1,167 @@
+{
+  "scope": "Fixed editorial historical catalog, four known records, one anonymous synthetic profile. Official facts independently checked on 2026-12-17. No live discovery generalization.",
+  "profile": {
+    "country": "MA",
+    "student": true,
+    "semesters": 1,
+    "budget": 0,
+    "tags": [
+      "ai",
+      "computing",
+      "founder"
+    ]
+  },
+  "request": {
+    "query": "Find AI opportunities: internships, startup funding and developer tools",
+    "mode": "historical"
+  },
+  "opportunities": [
+    {
+      "id": "cern-openlab-2026",
+      "deadline": "2026-01-26T23:59:00+01:00",
+      "eligibility": "Closed",
+      "official_sources": [
+        "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/"
+      ],
+      "claim_checks": [
+        {
+          "field": "deadline",
+          "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+          "anchors": [
+            "26 January 2026",
+            "23:59",
+            "Geneva|CET"
+          ]
+        },
+        {
+          "field": "programme",
+          "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+          "anchors": [
+            "computing",
+            "lectures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cern-openlab-2027",
+      "deadline": "2027-01-21T23:59:00+01:00",
+      "eligibility": "Not eligible",
+      "official_sources": [
+        "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+        "https://openlab.cern/faqs-summer-student-programme/"
+      ],
+      "claim_checks": [
+        {
+          "field": "deadline",
+          "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+          "anchors": [
+            "21 January 2027",
+            "23:59",
+            "Geneva"
+          ]
+        },
+        {
+          "field": "eligibility",
+          "url": "https://openlab.cern/faqs-summer-student-programme/",
+          "anchors": [
+            "Bachelor",
+            "Master",
+            "six semesters|6 semesters",
+            "summer 2027"
+          ]
+        },
+        {
+          "field": "funding",
+          "url": "https://openlab.cern/faqs-summer-student-programme/",
+          "anchors": [
+            "94\\s*CHF|CHF\\s*94",
+            "per (calendar )?day|daily",
+            "travel",
+            "end|after the stay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yc-spring-2027",
+      "deadline": "2027-02-15T20:00:00-08:00",
+      "official_sources": [
+        "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+        "https://www.ycombinator.com/faq",
+        "https://www.ycombinator.com/apply/"
+      ],
+      "claim_checks": [
+        {
+          "field": "deadline",
+          "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+          "anchors": [
+            "15 February|February 15",
+            "spring"
+          ]
+        },
+        {
+          "field": "deadline",
+          "url": "https://www.ycombinator.com/apply/",
+          "anchors": [
+            "15 February|February 15",
+            "8(?::00)?\\s*p\\.?m|20:00",
+            "PT|Pacific"
+          ]
+        },
+        {
+          "field": "funding",
+          "url": "https://www.ycombinator.com/faq",
+          "anchors": [
+            "500,000",
+            "invest"
+          ]
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.ycombinator.com/faq",
+          "anchors": [
+            "startups?",
+            "anywhere in the world"
+          ]
+        },
+        {
+          "field": "location",
+          "url": "https://www.ycombinator.com/faq",
+          "anchors": [
+            "in.person",
+            "San Francisco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github-student",
+      "deadline": null,
+      "official_sources": [
+        "https://education.github.com/pack",
+        "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student"
+      ],
+      "claim_checks": [
+        {
+          "field": "programme",
+          "url": "https://education.github.com/pack",
+          "anchors": [
+            "partner",
+            "student"
+          ]
+        },
+        {
+          "field": "eligibility",
+          "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+          "anchors": [
+            "enrollment",
+            "proof",
+            "13"
+          ]
+        }
+      ],
+      "eligibility": "Needs review"
+    }
+  ]
+}

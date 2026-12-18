@@ -1,0 +1,47 @@
+{
+  "query": "Find currently open AI hackathons in Morocco. Retrieve official sources and verify application deadlines.",
+  "status": "failed",
+  "error": "Official source could not be verified in live mode. No historical fallback was substituted.",
+  "research_stats": {
+    "retrieved_count": 0,
+    "verified_count": 0,
+    "candidate_count": 0,
+    "diagnostics": [
+      "https://ghw.mlh.com/robots.txt \u2014 organiser source unavailable or not safe to retrieve.",
+      "https://imaginecup.microsoft.com/robots.txt \u2014 organiser source unavailable or not safe to retrieve.",
+      "https://solve.mit.edu/robots.txt \u2014 organiser source unavailable or not safe to retrieve.",
+      "https://ghw.mlh.com/ \u2014 organizer automation access did not permit retrieval.",
+      "https://imaginecup.microsoft.com/en-us \u2014 organizer automation access did not permit retrieval.",
+      "https://solve.mit.edu/challenges \u2014 organizer automation access did not permit retrieval."
+    ],
+    "fixture": false,
+    "source_count": 0
+  },
+  "discovery_sources": [],
+  "events": [
+    {
+      "agent": "Orchestrator",
+      "status": "running",
+      "message": "Orchestrator started.",
+      "at": "2026-12-18T17:22:11.611+00:00"
+    },
+    {
+      "agent": "Orchestrator",
+      "status": "complete",
+      "message": "Objective interpreted via deterministic (no model); source text is never passed to the model.",
+      "at": "2026-12-18T17:22:11.611+00:00"
+    },
+    {
+      "agent": "Discovery",
+      "status": "running",
+      "message": "Discovery started.",
+      "at": "2026-12-18T17:22:11.611+00:00"
+    },
+    {
+      "agent": "Discovery",
+      "status": "failed",
+      "message": "Official source could not be verified in live mode. No historical fallback was substituted.",
+      "at": "2026-12-18T17:22:11.628+00:00"
+    }
+  ]
+}

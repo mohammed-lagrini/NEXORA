@@ -1,0 +1,484 @@
+{
+  "kind": "actual app entrypoint over loopback; no injected fixtures",
+  "results": [
+    {
+      "query": "Find open AI hackathons, startup competitions, grants, and accelerator programs available to Moroccan student founders in 2027, with a maximum application budget of €0. Verify official sources, deadlines, eligibility requirements, funding conditions, and provide actionable recommendations.",
+      "status": "completed",
+      "mode": "live",
+      "elapsed_ms": 12300,
+      "inference": "local model + deterministic verification",
+      "inference_details": {
+        "provider": "local",
+        "model": "SmolLM2-135M-Instruct",
+        "attempts": [
+          {
+            "provider": "local",
+            "state": "success"
+          }
+        ],
+        "fallbacks": [],
+        "cost_usd": 0,
+        "token_usage": {},
+        "live_verified": false,
+        "latency_ms": 1691
+      },
+      "research_stats": {
+        "retrieved_count": 11,
+        "verified_count": 8,
+        "candidate_count": 22,
+        "diagnostics": [
+          "https://imaginecup.microsoft.com/robots.txt — organiser source unavailable or not safe to retrieve.",
+          "https://imaginecup.microsoft.com/en-us — organizer automation access did not permit retrieval."
+        ],
+        "fixture": false,
+        "source_count": 11
+      },
+      "discovery_sources": [
+        {
+          "url": "https://www.ycombinator.com/apply/",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:18.684090+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://www.techstars.com/founder-catalyst",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:18.687162+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://nlnet.nl/propose/",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:18.691617+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://ghw.mlh.com/",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:18.698929+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://startup.google.com/programs/accelerator/",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:18.705594+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://www.techstars.com/accelerators",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:18.709155+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://solve.mit.edu/challenges",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:18.714684+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://www.techstars.com/accelerators/baltimore-ai-health",
+          "kind": "official organizer",
+          "observed_on": "2026-12-18T16:47:21.447060+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://startup.google.com/programs/accelerator/europe-middle-east-africa/",
+          "kind": "official organizer",
+          "observed_on": "2026-12-18T16:47:21.453736+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://www.techstars.com/accelerators/abn-amro-techstars-future-of-finance-accelerator",
+          "kind": "official organizer",
+          "observed_on": "2026-12-18T16:47:21.456719+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://www.techstars.com/accelerators/northwestern-medicine-healthcare",
+          "kind": "official organizer",
+          "observed_on": "2026-12-18T16:47:21.460017+00:00",
+          "provenance": "live organizer page"
+        }
+      ],
+      "excluded_count": 0,
+      "error": null,
+      "source_status": "live official sources",
+      "results": [
+        {
+          "id": "live-4762c85ba4e0f6d93d4f0d0e",
+          "title": "Apply to Y Combinator",
+          "url": "https://www.ycombinator.com/apply/",
+          "deadline": "2027-02-15T20:00:00-08:00",
+          "availability": "OPEN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Y Combinator is accepting applications for the Spring 2027 Batch funding cycle. | The deadline to apply on time is February 15 at 8pm PT; …",
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:18.684090+00:00",
+              "provenance": "Live official source",
+              "excerpt_truncated": true
+            },
+            {
+              "field": "deadline",
+              "text": "",
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:18.684090+00:00",
+              "provenance": "Live official source",
+              "excerpt_truncated": true
+            }
+          ]
+        }
+      ],
+      "uncertain_results": [
+        {
+          "id": "live-672c93e36591d1aebe18f59d",
+          "title": "Northwestern Medicine & Techstars Healthcare Accelerator",
+          "url": "https://www.techstars.com/accelerators/northwestern-medicine-healthcare",
+          "deadline": null,
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Applications Open",
+              "url": "https://www.techstars.com/accelerators/northwestern-medicine-healthcare",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:21.460017+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "field": "deadline",
+              "text": "Applications Now Open for Third Class of Northwestern Medicine & Techstars Healthcare Accelerator",
+              "url": "https://www.techstars.com/accelerators/northwestern-medicine-healthcare",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:21.460017+00:00",
+              "provenance": "Live official source"
+            }
+          ]
+        },
+        {
+          "id": "live-a248778e98f9a015f19510d1",
+          "title": "ABN AMRO + Techstars Future of Finance Accelerator",
+          "url": "https://www.techstars.com/accelerators/abn-amro-techstars-future-of-finance-accelerator",
+          "deadline": null,
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Applications Open",
+              "url": "https://www.techstars.com/accelerators/abn-amro-techstars-future-of-finance-accelerator",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:21.456719+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "field": "deadline",
+              "text": "Applications Open: The 6th Edition of the ABN AMRO + Techstars Future of Finance Accelerator",
+              "url": "https://www.techstars.com/accelerators/abn-amro-techstars-future-of-finance-accelerator",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:21.456719+00:00",
+              "provenance": "Live official source"
+            }
+          ]
+        },
+        {
+          "id": "live-83509003dc16626d16f3fb70",
+          "title": "Techstars AI Health Baltimore",
+          "url": "https://www.techstars.com/accelerators/baltimore-ai-health",
+          "deadline": null,
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Applications Open",
+              "url": "https://www.techstars.com/accelerators/baltimore-ai-health",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:21.447060+00:00",
+              "provenance": "Live official source"
+            }
+          ]
+        },
+        {
+          "id": "live-8b6a0f2267d661064eb497a6",
+          "title": "Your Startup Journey Starts Here",
+          "url": "https://www.techstars.com/founder-catalyst",
+          "deadline": null,
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "Apply Today FOUNDER CATALYST Your Startup Journey Starts Here Techstars Founder Catalyst is a 10-week pre-accelerator program for early-stage founders who are ready to sharpen …",
+              "url": "https://www.techstars.com/founder-catalyst",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:18.687162+00:00",
+              "provenance": "Live official source",
+              "excerpt_truncated": true
+            }
+          ]
+        },
+        {
+          "id": "live-a9c10b745a8b8ae39be3e796",
+          "title": "Europe, Middle East, Africa Europe, Middle East, Africa",
+          "url": "https://startup.google.com/programs/accelerator/europe-middle-east-africa/",
+          "deadline": null,
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "for Startups Jump to content Europe, Middle East, Africa Our accelerators are designed to bring the best of Google's programs, products, people and technology to …",
+              "url": "https://startup.google.com/programs/accelerator/europe-middle-east-africa/",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:21.453736+00:00",
+              "provenance": "Live official source",
+              "excerpt_truncated": true
+            }
+          ]
+        },
+        {
+          "id": "live-4044adae3e5a058fd9e78b7b",
+          "title": "Apply for a grant",
+          "url": "https://nlnet.nl/propose/",
+          "deadline": "2027-01-03",
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Next deadline January 3, 2027",
+              "url": "https://nlnet.nl/propose/",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:18.691617+00:00",
+              "provenance": "Live official source"
+            }
+          ]
+        },
+        {
+          "id": "live-7ef80898d94a630aeb8ac899",
+          "title": "Global Hack Week",
+          "url": "https://ghw.mlh.com/",
+          "deadline": null,
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "Each month we host a Global Hack Week where you can learn new skills, build your portfolio, attend fun sessions and connect with other hackers …",
+              "url": "https://ghw.mlh.com/",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:18.698929+00:00",
+              "provenance": "Live official source",
+              "excerpt_truncated": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": "Find open source internet privacy grants in 2027 with no application fee.",
+      "status": "completed",
+      "mode": "live",
+      "elapsed_ms": 6646,
+      "inference": "local model + deterministic verification",
+      "inference_details": {
+        "provider": "local",
+        "model": "SmolLM2-135M-Instruct",
+        "attempts": [
+          {
+            "provider": "local",
+            "state": "success"
+          }
+        ],
+        "fallbacks": [],
+        "cost_usd": 0,
+        "token_usage": {},
+        "live_verified": false,
+        "latency_ms": 1649
+      },
+      "research_stats": {
+        "retrieved_count": 1,
+        "verified_count": 1,
+        "candidate_count": 1,
+        "diagnostics": [],
+        "fixture": false,
+        "source_count": 1
+      },
+      "discovery_sources": [
+        {
+          "url": "https://nlnet.nl/propose/",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:15.816977+00:00",
+          "provenance": "live organizer page"
+        }
+      ],
+      "excluded_count": 0,
+      "error": null,
+      "source_status": "live official sources",
+      "results": [],
+      "uncertain_results": [
+        {
+          "id": "live-4044adae3e5a058fd9e78b7b",
+          "title": "Apply for a grant",
+          "url": "https://nlnet.nl/propose/",
+          "deadline": "2027-01-03",
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Next deadline January 3, 2027",
+              "url": "https://nlnet.nl/propose/",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:15.816977+00:00",
+              "provenance": "Live official source"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query": "Find 2027 online hackathons for beginner developers.",
+      "status": "completed",
+      "mode": "live",
+      "elapsed_ms": 11805,
+      "inference": "local model + deterministic verification",
+      "inference_details": {
+        "provider": "local",
+        "model": "SmolLM2-135M-Instruct",
+        "attempts": [
+          {
+            "provider": "local",
+            "state": "success"
+          }
+        ],
+        "fallbacks": [],
+        "cost_usd": 0,
+        "token_usage": {},
+        "live_verified": false,
+        "latency_ms": 1714
+      },
+      "research_stats": {
+        "retrieved_count": 3,
+        "verified_count": 0,
+        "candidate_count": 2,
+        "diagnostics": [
+          "https://imaginecup.microsoft.com/robots.txt — organiser source unavailable or not safe to retrieve.",
+          "https://imaginecup.microsoft.com/en-us — organizer automation access did not permit retrieval."
+        ],
+        "fixture": false,
+        "source_count": 3
+      },
+      "discovery_sources": [
+        {
+          "url": "https://ghw.mlh.com/",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:30.613983+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://solve.mit.edu/challenges",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T16:47:30.619226+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://ghw.mlh.com/events/beginners-week2",
+          "kind": "official organizer",
+          "observed_on": "2026-12-18T16:47:33.352321+00:00",
+          "provenance": "live organizer page"
+        }
+      ],
+      "excluded_count": 0,
+      "error": null,
+      "source_status": "live official sources",
+      "results": [],
+      "uncertain_results": [
+        {
+          "id": "live-5a0136dc0276c65a3569b3f8",
+          "title": "Global Hack Week Beginners",
+          "url": "https://ghw.mlh.com/events/beginners-week2",
+          "deadline": null,
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "Beginners January 8th - 15th, 2027 Spend a week hacking with the MLH community at GHW Beginners Week! Global Hack Week takes place throughout the …",
+              "url": "https://ghw.mlh.com/events/beginners-week2",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:33.352321+00:00",
+              "provenance": "Live official source",
+              "excerpt_truncated": true
+            }
+          ]
+        },
+        {
+          "id": "live-7ef80898d94a630aeb8ac899",
+          "title": "Global Hack Week",
+          "url": "https://ghw.mlh.com/",
+          "deadline": null,
+          "availability": "UNKNOWN",
+          "eligibility": "Needs review",
+          "cost": null,
+          "funding": null,
+          "recommendation": "VERIFY",
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "",
+              "url": "https://ghw.mlh.com/",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T16:47:30.613983+00:00",
+              "provenance": "Live official source",
+              "excerpt_truncated": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "local_review": {
+    "local_only": true,
+    "status": "approved",
+    "steps": 3
+  },
+  "publication_note": "Publisher excerpts abbreviated for this archive; measured counts, exact citation URLs, timestamps and statuses are preserved."
+}

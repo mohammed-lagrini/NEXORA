@@ -1,0 +1,1293 @@
+{
+  "measured_at_utc": "2026-12-17T22:58:02.958383+00:00",
+  "scope": "Fixed editorial historical catalog, four known records, one anonymous synthetic profile. Official facts independently checked on 2026-12-17. No live discovery generalization.",
+  "request": {
+    "query": "Find AI opportunities: internships, startup funding and developer tools",
+    "mode": "historical"
+  },
+  "runs": [
+    {
+      "wall_seconds": 1.018597,
+      "status": "completed",
+      "metrics": {
+        "relevant": 4,
+        "emitted": 4,
+        "expected": 4,
+        "duplicate_rows": 0,
+        "missed": [],
+        "unexpected": [],
+        "official_links_unique": 8,
+        "emitted_claims": 12,
+        "supported_claims": 12,
+        "unsupported_assertions": 0,
+        "unscored_assertions": 0,
+        "unknown_or_conflicting_claims": 0,
+        "deadline_correct": 4,
+        "deadline_cases": 4,
+        "eligibility_correct": 3,
+        "eligibility_cases": 3
+      },
+      "checks": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": {
+            "actual": "2027-02-15T20:00:00-08:00",
+            "expected": "2027-02-15T20:00:00-08:00",
+            "match": true
+          }
+        },
+        {
+          "id": "github-student",
+          "deadline": {
+            "actual": null,
+            "expected": null,
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Needs review",
+            "expected": "Needs review",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": {
+            "actual": "2027-01-21T23:59:00+01:00",
+            "expected": "2027-01-21T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Not eligible",
+            "expected": "Not eligible",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": {
+            "actual": "2026-01-26T23:59:00+01:00",
+            "expected": "2026-01-26T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Closed",
+            "expected": "Closed",
+            "match": true
+          }
+        }
+      ],
+      "evaluated_output": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": "2027-02-15T20:00:00-08:00",
+          "eligibility": "Likely eligible",
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 calendar gives 15 February as the Spring round deadline; this snapshot does not record a time of day.",
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "deadline",
+              "text": "The Spring 2027 application page specifies 15 February at 8:00 pm Pacific Time.",
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "YC states that it invests USD 500,000 in each accepted company.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "YC says its application is open to startups anywhere in the world.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "location",
+              "text": "YC says the programme takes place in person in San Francisco.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "github-student",
+          "deadline": null,
+          "eligibility": "Needs review",
+          "sources": [
+            {
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "programme",
+              "text": "GitHub Education lists partner tools and student offers in its Student Developer Pack.",
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "GitHub requires eligible student enrollment, access to proof of academic status and a minimum age of 13.",
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": "2027-01-21T23:59:00+01:00",
+          "eligibility": "Not eligible",
+          "sources": [
+            {
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 call lists 21 January 2027 at 23:59 Geneva time.",
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "Applicants are Bachelor or Master students with a computing background and must have completed at least six semesters by summer 2027.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "The FAQ gives a CHF 94 daily scholarship after tax and a separate travel allowance paid after the stay.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": "2026-01-26T23:59:00+01:00",
+          "eligibility": "Closed",
+          "sources": [
+            {
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2026 application deadline was 26 January 2026, 23:59 Geneva time (CET).",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "programme",
+              "text": "Students take part in computing research and attend lectures by CERN computing experts.",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        }
+      ],
+      "event_count": 10,
+      "elapsed_ms_reported_by_engine": 1006,
+      "inference": "deterministic (no model)"
+    },
+    {
+      "wall_seconds": 1.010113,
+      "status": "completed",
+      "metrics": {
+        "relevant": 4,
+        "emitted": 4,
+        "expected": 4,
+        "duplicate_rows": 0,
+        "missed": [],
+        "unexpected": [],
+        "official_links_unique": 8,
+        "emitted_claims": 12,
+        "supported_claims": 12,
+        "unsupported_assertions": 0,
+        "unscored_assertions": 0,
+        "unknown_or_conflicting_claims": 0,
+        "deadline_correct": 4,
+        "deadline_cases": 4,
+        "eligibility_correct": 3,
+        "eligibility_cases": 3
+      },
+      "checks": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": {
+            "actual": "2027-02-15T20:00:00-08:00",
+            "expected": "2027-02-15T20:00:00-08:00",
+            "match": true
+          }
+        },
+        {
+          "id": "github-student",
+          "deadline": {
+            "actual": null,
+            "expected": null,
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Needs review",
+            "expected": "Needs review",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": {
+            "actual": "2027-01-21T23:59:00+01:00",
+            "expected": "2027-01-21T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Not eligible",
+            "expected": "Not eligible",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": {
+            "actual": "2026-01-26T23:59:00+01:00",
+            "expected": "2026-01-26T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Closed",
+            "expected": "Closed",
+            "match": true
+          }
+        }
+      ],
+      "evaluated_output": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": "2027-02-15T20:00:00-08:00",
+          "eligibility": "Likely eligible",
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 calendar gives 15 February as the Spring round deadline; this snapshot does not record a time of day.",
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "deadline",
+              "text": "The Spring 2027 application page specifies 15 February at 8:00 pm Pacific Time.",
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "YC states that it invests USD 500,000 in each accepted company.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "YC says its application is open to startups anywhere in the world.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "location",
+              "text": "YC says the programme takes place in person in San Francisco.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "github-student",
+          "deadline": null,
+          "eligibility": "Needs review",
+          "sources": [
+            {
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "programme",
+              "text": "GitHub Education lists partner tools and student offers in its Student Developer Pack.",
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "GitHub requires eligible student enrollment, access to proof of academic status and a minimum age of 13.",
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": "2027-01-21T23:59:00+01:00",
+          "eligibility": "Not eligible",
+          "sources": [
+            {
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 call lists 21 January 2027 at 23:59 Geneva time.",
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "Applicants are Bachelor or Master students with a computing background and must have completed at least six semesters by summer 2027.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "The FAQ gives a CHF 94 daily scholarship after tax and a separate travel allowance paid after the stay.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": "2026-01-26T23:59:00+01:00",
+          "eligibility": "Closed",
+          "sources": [
+            {
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2026 application deadline was 26 January 2026, 23:59 Geneva time (CET).",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "programme",
+              "text": "Students take part in computing research and attend lectures by CERN computing experts.",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        }
+      ],
+      "event_count": 10,
+      "elapsed_ms_reported_by_engine": 1006,
+      "inference": "deterministic (no model)"
+    },
+    {
+      "wall_seconds": 1.019481,
+      "status": "completed",
+      "metrics": {
+        "relevant": 4,
+        "emitted": 4,
+        "expected": 4,
+        "duplicate_rows": 0,
+        "missed": [],
+        "unexpected": [],
+        "official_links_unique": 8,
+        "emitted_claims": 12,
+        "supported_claims": 12,
+        "unsupported_assertions": 0,
+        "unscored_assertions": 0,
+        "unknown_or_conflicting_claims": 0,
+        "deadline_correct": 4,
+        "deadline_cases": 4,
+        "eligibility_correct": 3,
+        "eligibility_cases": 3
+      },
+      "checks": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": {
+            "actual": "2027-02-15T20:00:00-08:00",
+            "expected": "2027-02-15T20:00:00-08:00",
+            "match": true
+          }
+        },
+        {
+          "id": "github-student",
+          "deadline": {
+            "actual": null,
+            "expected": null,
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Needs review",
+            "expected": "Needs review",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": {
+            "actual": "2027-01-21T23:59:00+01:00",
+            "expected": "2027-01-21T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Not eligible",
+            "expected": "Not eligible",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": {
+            "actual": "2026-01-26T23:59:00+01:00",
+            "expected": "2026-01-26T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Closed",
+            "expected": "Closed",
+            "match": true
+          }
+        }
+      ],
+      "evaluated_output": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": "2027-02-15T20:00:00-08:00",
+          "eligibility": "Likely eligible",
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 calendar gives 15 February as the Spring round deadline; this snapshot does not record a time of day.",
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "deadline",
+              "text": "The Spring 2027 application page specifies 15 February at 8:00 pm Pacific Time.",
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "YC states that it invests USD 500,000 in each accepted company.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "YC says its application is open to startups anywhere in the world.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "location",
+              "text": "YC says the programme takes place in person in San Francisco.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "github-student",
+          "deadline": null,
+          "eligibility": "Needs review",
+          "sources": [
+            {
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "programme",
+              "text": "GitHub Education lists partner tools and student offers in its Student Developer Pack.",
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "GitHub requires eligible student enrollment, access to proof of academic status and a minimum age of 13.",
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": "2027-01-21T23:59:00+01:00",
+          "eligibility": "Not eligible",
+          "sources": [
+            {
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 call lists 21 January 2027 at 23:59 Geneva time.",
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "Applicants are Bachelor or Master students with a computing background and must have completed at least six semesters by summer 2027.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "The FAQ gives a CHF 94 daily scholarship after tax and a separate travel allowance paid after the stay.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": "2026-01-26T23:59:00+01:00",
+          "eligibility": "Closed",
+          "sources": [
+            {
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2026 application deadline was 26 January 2026, 23:59 Geneva time (CET).",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "programme",
+              "text": "Students take part in computing research and attend lectures by CERN computing experts.",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        }
+      ],
+      "event_count": 10,
+      "elapsed_ms_reported_by_engine": 1005,
+      "inference": "deterministic (no model)"
+    },
+    {
+      "wall_seconds": 1.013107,
+      "status": "completed",
+      "metrics": {
+        "relevant": 4,
+        "emitted": 4,
+        "expected": 4,
+        "duplicate_rows": 0,
+        "missed": [],
+        "unexpected": [],
+        "official_links_unique": 8,
+        "emitted_claims": 12,
+        "supported_claims": 12,
+        "unsupported_assertions": 0,
+        "unscored_assertions": 0,
+        "unknown_or_conflicting_claims": 0,
+        "deadline_correct": 4,
+        "deadline_cases": 4,
+        "eligibility_correct": 3,
+        "eligibility_cases": 3
+      },
+      "checks": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": {
+            "actual": "2027-02-15T20:00:00-08:00",
+            "expected": "2027-02-15T20:00:00-08:00",
+            "match": true
+          }
+        },
+        {
+          "id": "github-student",
+          "deadline": {
+            "actual": null,
+            "expected": null,
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Needs review",
+            "expected": "Needs review",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": {
+            "actual": "2027-01-21T23:59:00+01:00",
+            "expected": "2027-01-21T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Not eligible",
+            "expected": "Not eligible",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": {
+            "actual": "2026-01-26T23:59:00+01:00",
+            "expected": "2026-01-26T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Closed",
+            "expected": "Closed",
+            "match": true
+          }
+        }
+      ],
+      "evaluated_output": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": "2027-02-15T20:00:00-08:00",
+          "eligibility": "Likely eligible",
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 calendar gives 15 February as the Spring round deadline; this snapshot does not record a time of day.",
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "deadline",
+              "text": "The Spring 2027 application page specifies 15 February at 8:00 pm Pacific Time.",
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "YC states that it invests USD 500,000 in each accepted company.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "YC says its application is open to startups anywhere in the world.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "location",
+              "text": "YC says the programme takes place in person in San Francisco.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "github-student",
+          "deadline": null,
+          "eligibility": "Needs review",
+          "sources": [
+            {
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "programme",
+              "text": "GitHub Education lists partner tools and student offers in its Student Developer Pack.",
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "GitHub requires eligible student enrollment, access to proof of academic status and a minimum age of 13.",
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": "2027-01-21T23:59:00+01:00",
+          "eligibility": "Not eligible",
+          "sources": [
+            {
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 call lists 21 January 2027 at 23:59 Geneva time.",
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "Applicants are Bachelor or Master students with a computing background and must have completed at least six semesters by summer 2027.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "The FAQ gives a CHF 94 daily scholarship after tax and a separate travel allowance paid after the stay.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": "2026-01-26T23:59:00+01:00",
+          "eligibility": "Closed",
+          "sources": [
+            {
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2026 application deadline was 26 January 2026, 23:59 Geneva time (CET).",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "programme",
+              "text": "Students take part in computing research and attend lectures by CERN computing experts.",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        }
+      ],
+      "event_count": 10,
+      "elapsed_ms_reported_by_engine": 1005,
+      "inference": "deterministic (no model)"
+    },
+    {
+      "wall_seconds": 1.020663,
+      "status": "completed",
+      "metrics": {
+        "relevant": 4,
+        "emitted": 4,
+        "expected": 4,
+        "duplicate_rows": 0,
+        "missed": [],
+        "unexpected": [],
+        "official_links_unique": 8,
+        "emitted_claims": 12,
+        "supported_claims": 12,
+        "unsupported_assertions": 0,
+        "unscored_assertions": 0,
+        "unknown_or_conflicting_claims": 0,
+        "deadline_correct": 4,
+        "deadline_cases": 4,
+        "eligibility_correct": 3,
+        "eligibility_cases": 3
+      },
+      "checks": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": {
+            "actual": "2027-02-15T20:00:00-08:00",
+            "expected": "2027-02-15T20:00:00-08:00",
+            "match": true
+          }
+        },
+        {
+          "id": "github-student",
+          "deadline": {
+            "actual": null,
+            "expected": null,
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Needs review",
+            "expected": "Needs review",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": {
+            "actual": "2027-01-21T23:59:00+01:00",
+            "expected": "2027-01-21T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Not eligible",
+            "expected": "Not eligible",
+            "match": true
+          }
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": {
+            "actual": "2026-01-26T23:59:00+01:00",
+            "expected": "2026-01-26T23:59:00+01:00",
+            "match": true
+          },
+          "eligibility": {
+            "actual": "Closed",
+            "expected": "Closed",
+            "match": true
+          }
+        }
+      ],
+      "evaluated_output": [
+        {
+          "id": "yc-spring-2027",
+          "deadline": "2027-02-15T20:00:00-08:00",
+          "eligibility": "Likely eligible",
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 calendar gives 15 February as the Spring round deadline; this snapshot does not record a time of day.",
+              "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "deadline",
+              "text": "The Spring 2027 application page specifies 15 February at 8:00 pm Pacific Time.",
+              "url": "https://www.ycombinator.com/apply/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "YC states that it invests USD 500,000 in each accepted company.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "YC says its application is open to startups anywhere in the world.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "location",
+              "text": "YC says the programme takes place in person in San Francisco.",
+              "url": "https://www.ycombinator.com/faq",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "github-student",
+          "deadline": null,
+          "eligibility": "Needs review",
+          "sources": [
+            {
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "programme",
+              "text": "GitHub Education lists partner tools and student offers in its Student Developer Pack.",
+              "url": "https://education.github.com/pack",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "GitHub requires eligible student enrollment, access to proof of academic status and a minimum age of 13.",
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2027",
+          "deadline": "2027-01-21T23:59:00+01:00",
+          "eligibility": "Not eligible",
+          "sources": [
+            {
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2027 call lists 21 January 2027 at 23:59 Geneva time.",
+              "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "eligibility",
+              "text": "Applicants are Bachelor or Master students with a computing background and must have completed at least six semesters by summer 2027.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "funding",
+              "text": "The FAQ gives a CHF 94 daily scholarship after tax and a separate travel allowance paid after the stay.",
+              "url": "https://openlab.cern/faqs-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        },
+        {
+          "id": "cern-openlab-2026",
+          "deadline": "2026-01-26T23:59:00+01:00",
+          "eligibility": "Closed",
+          "sources": [
+            {
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "The 2026 application deadline was 26 January 2026, 23:59 Geneva time (CET).",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            },
+            {
+              "field": "programme",
+              "text": "Students take part in computing research and attend lectures by CERN computing experts.",
+              "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+              "kind": "official",
+              "observed_on": "2026-12-17",
+              "provenance": "historical editorial paraphrase"
+            }
+          ]
+        }
+      ],
+      "event_count": 10,
+      "elapsed_ms_reported_by_engine": 1004,
+      "inference": "deterministic (no model)"
+    }
+  ],
+  "server_profile_mode": null,
+  "median_wall_seconds": 1.018597,
+  "method": "POST to terminal session, includes localhost and polling; not end-to-end user time"
+}

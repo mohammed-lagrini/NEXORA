@@ -1,0 +1,140 @@
+{
+  "method": "Actual live app HTTP entrypoint, no injected fixtures",
+  "runs": [
+    {
+      "query": "Find currently open AI hackathons in Morocco. Retrieve official sources and verify application deadlines.",
+      "status": "completed",
+      "mode": "live",
+      "elapsed_ms": 11193,
+      "inference": "local model + deterministic verification",
+      "inference_details": {
+        "provider": "local",
+        "model": "SmolLM2-135M-Instruct",
+        "attempts": [
+          {
+            "provider": "local",
+            "state": "success"
+          }
+        ],
+        "fallbacks": [],
+        "cost_usd": 0,
+        "token_usage": {},
+        "live_verified": false,
+        "latency_ms": 1739
+      },
+      "evidence_assist": {
+        "provider": null,
+        "model": null,
+        "status": "disabled",
+        "attempts": [],
+        "live_verified": false,
+        "advisory_only": true,
+        "cost_usd": null,
+        "latency_ms": 0
+      },
+      "research_stats": {
+        "retrieved_count": 2,
+        "verified_count": 0,
+        "candidate_count": 1,
+        "diagnostics": [
+          "https://aicommunitydays.ai/robots.txt — robots: CONNECTION_TIMEOUT",
+          "https://aisec.uca.ma/robots.txt — robots: CONNECTION_TIMEOUT",
+          "https://aicommunitydays.ai/hackathon/africa — source: ROBOTS_UNAVAILABLE",
+          "https://aicommunitydays.ai/hackathon — source: ROBOTS_UNAVAILABLE",
+          "https://aisec.uca.ma/hackathon/index.html — source: ROBOTS_UNAVAILABLE",
+          "Evidence assist: disabled; source facts and deterministic gates are unchanged."
+        ],
+        "fixture": false,
+        "source_count": 2
+      },
+      "discovery_sources": [
+        {
+          "url": "https://alliance-access.com/ai-fintech-hackathon",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:23:52.458466+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://data.gov.ma/index.php/fr/actualites",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:23:52.465126+00:00",
+          "provenance": "live organizer page"
+        }
+      ],
+      "discovery_failures": [
+        {
+          "url": "https://aicommunitydays.ai/robots.txt",
+          "phase": "robots",
+          "code": "CONNECTION_TIMEOUT"
+        },
+        {
+          "url": "https://aisec.uca.ma/robots.txt",
+          "phase": "robots",
+          "code": "CONNECTION_TIMEOUT"
+        },
+        {
+          "url": "https://aicommunitydays.ai/hackathon/africa",
+          "phase": "source",
+          "code": "ROBOTS_UNAVAILABLE"
+        },
+        {
+          "url": "https://aicommunitydays.ai/hackathon",
+          "phase": "source",
+          "code": "ROBOTS_UNAVAILABLE"
+        },
+        {
+          "url": "https://aisec.uca.ma/hackathon/index.html",
+          "phase": "source",
+          "code": "ROBOTS_UNAVAILABLE"
+        }
+      ],
+      "discovery_transport": "operator_https_proxy",
+      "search_stats": {
+        "providers": [
+          "hacker-news"
+        ],
+        "request_count": 2,
+        "completed_count": 1,
+        "lead_count": 7,
+        "admitted_count": 0,
+        "official_lead_fetches": 0
+      },
+      "excluded_count": 0,
+      "error": null,
+      "results": [],
+      "uncertain_results": [
+        {
+          "id": "live-28b5bc0fcc0f390978ee73f1",
+          "title": "Ai Fintech Hackathon | Alliance Access - El Jadida | Consult",
+          "url": "https://alliance-access.com/ai-fintech-hackathon",
+          "deadline": null,
+          "deadline_status": "UNKNOWN",
+          "eligibility": "Needs review",
+          "provenance": "Live official source",
+          "recommendation": "VERIFY",
+          "cost": null,
+          "sources": [
+            {
+              "url": "https://alliance-access.com/ai-fintech-hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:23:52.458466+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "Ai Fintech Hackathon | Alliance Access - El Jadida | Consult Ai Fintech Hackathon on Alliance Access - El Jadida | Consulting, Formation & Travail.",
+              "url": "https://alliance-access.com/ai-fintech-hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:23:52.458466+00:00",
+              "provenance": "Live official source",
+              "excerpt_abbreviated": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": null
+}

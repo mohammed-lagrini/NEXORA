@@ -1,0 +1,87 @@
+{
+  "scope": "Fixed editorial historical catalog, narrow CERN query as a negative control for irrelevant records.",
+  "profile": {
+    "country": "MA",
+    "student": true,
+    "semesters": 1,
+    "budget": 0,
+    "tags": [
+      "ai",
+      "computing",
+      "founder"
+    ]
+  },
+  "request": {
+    "query": "Find CERN student computing research internships",
+    "mode": "historical"
+  },
+  "opportunities": [
+    {
+      "id": "cern-openlab-2026",
+      "deadline": "2026-01-26T23:59:00+01:00",
+      "eligibility": "Closed",
+      "official_sources": [
+        "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/"
+      ],
+      "claim_checks": [
+        {
+          "field": "deadline",
+          "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+          "anchors": [
+            "26 January 2026",
+            "23:59",
+            "Geneva|CET"
+          ]
+        },
+        {
+          "field": "programme",
+          "url": "https://openlab.cern/call-for-applications-is-open-apply-now-to-the-2026-edition-of-the-cern-openlab-summer-student-programme/",
+          "anchors": [
+            "computing",
+            "lectures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cern-openlab-2027",
+      "deadline": "2027-01-21T23:59:00+01:00",
+      "eligibility": "Not eligible",
+      "official_sources": [
+        "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+        "https://openlab.cern/faqs-summer-student-programme/"
+      ],
+      "claim_checks": [
+        {
+          "field": "deadline",
+          "url": "https://openlab.cern/applications-open-for-the-2027-cern-openlab-summer-student-programme/",
+          "anchors": [
+            "21 January 2027",
+            "23:59",
+            "Geneva"
+          ]
+        },
+        {
+          "field": "eligibility",
+          "url": "https://openlab.cern/faqs-summer-student-programme/",
+          "anchors": [
+            "Bachelor",
+            "Master",
+            "six semesters|6 semesters",
+            "summer 2027"
+          ]
+        },
+        {
+          "field": "funding",
+          "url": "https://openlab.cern/faqs-summer-student-programme/",
+          "anchors": [
+            "94\\s*CHF|CHF\\s*94",
+            "per (calendar )?day|daily",
+            "travel",
+            "end|after the stay"
+          ]
+        }
+      ]
+    }
+  ]
+}

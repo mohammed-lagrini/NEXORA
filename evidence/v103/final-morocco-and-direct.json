@@ -1,0 +1,350 @@
+{
+  "method": "Actual live app HTTP entrypoint, no injected fixtures",
+  "runs": [
+    {
+      "query": "Find currently open AI hackathons in Morocco. Retrieve official sources and verify application deadlines.",
+      "status": "completed",
+      "mode": "live",
+      "elapsed_ms": 12134,
+      "inference": "local model + deterministic verification",
+      "inference_details": {
+        "provider": "local",
+        "model": "SmolLM2-135M-Instruct",
+        "attempts": [
+          {
+            "provider": "local",
+            "state": "success"
+          }
+        ],
+        "fallbacks": [],
+        "cost_usd": 0,
+        "token_usage": {},
+        "live_verified": false,
+        "latency_ms": 1951
+      },
+      "evidence_assist": {
+        "status": "disabled",
+        "provider": null,
+        "model": null,
+        "attempts": [],
+        "live_verified": false,
+        "advisory_only": true,
+        "cost_usd": null,
+        "latency_ms": 0
+      },
+      "research_stats": {
+        "retrieved_count": 8,
+        "verified_count": 3,
+        "candidate_count": 3,
+        "diagnostics": [
+          "Evidence categorization: disabled; validated source fields, dates and conflicts are unchanged."
+        ],
+        "fixture": false,
+        "source_count": 8
+      },
+      "discovery_sources": [
+        {
+          "url": "https://aicommunitydays.ai/hackathon/africa",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:45:53.218928+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://aicommunitydays.ai/hackathon",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:45:53.226121+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://aicommunitydays.ai/events/aicd-global-hackathon-2027",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:45:53.237008+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://aisec.uca.ma/",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:45:53.249235+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://aisec.uca.ma/hackathon/index.html",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:45:53.251246+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://alliance-access.com/ai-fintech-hackathon",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:45:53.253650+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://data.gov.ma/index.php/fr/actualites",
+          "kind": "official organizer index",
+          "observed_on": "2026-12-18T17:45:53.259944+00:00",
+          "provenance": "live organizer page"
+        },
+        {
+          "url": "https://aicommunitydays.ai/hackathon/morocco",
+          "kind": "official organizer",
+          "observed_on": "2026-12-18T17:45:55.813376+00:00",
+          "provenance": "live organizer page"
+        }
+      ],
+      "discovery_failures": [],
+      "discovery_transport": "operator_https_proxy",
+      "search_stats": {
+        "providers": [
+          "tavily-keyless",
+          "technopark"
+        ],
+        "request_count": 2,
+        "completed_count": 2,
+        "lead_count": 10,
+        "admitted_count": 1,
+        "search_only_candidates": 0,
+        "official_lead_fetches": 1
+      },
+      "excluded_count": 0,
+      "error": null,
+      "source_url": null,
+      "research_outcome": {
+        "status": "verified",
+        "label": "Verified open opportunities",
+        "detail": "1 open application window(s) supported by publisher evidence; eligibility or coverage can still be incomplete.",
+        "verified_open_count": 1
+      },
+      "results": [
+        {
+          "id": "live-e6913c58e4e167881ae9aee1",
+          "title": "AICD Global Hackathon 2027 — Morocco",
+          "url": "https://aicommunitydays.ai/hackathon/morocco",
+          "deadline": "2027-01-05T23:59:00+01:00",
+          "deadline_status": "OPEN",
+          "eligibility": "Needs review",
+          "provenance": "Live official source",
+          "recommendation": "VERIFY",
+          "cost": "No participation fee reported by organizer.",
+          "sources": [
+            {
+              "url": "https://aicommunitydays.ai/hackathon/morocco",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:55.813376+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:53.226121+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Call for teams Tue 1 Dec 2026 to Tue 5 Jan 2027",
+              "url": "https://aicommunitydays.ai/hackathon/morocco",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:55.813376+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "field": "deadline",
+              "text": "Tue 5 Jan 2027, 23:59 Paris | Call for teams closes",
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:53.226121+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "field": "cost",
+              "text": "2 to 5 people, no fee",
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:53.226121+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "discovered_via": "query search + official source"
+        }
+      ],
+      "uncertain_results": [
+        {
+          "id": "live-28b5bc0fcc0f390978ee73f1",
+          "title": "Ai Fintech Hackathon | Alliance Access - El Jadida | Consult",
+          "url": "https://alliance-access.com/ai-fintech-hackathon",
+          "deadline": null,
+          "deadline_status": "UNKNOWN",
+          "eligibility": "Needs review",
+          "provenance": "Live official source",
+          "recommendation": "VERIFY",
+          "cost": null,
+          "sources": [
+            {
+              "url": "https://alliance-access.com/ai-fintech-hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:53.253650+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "Ai Fintech Hackathon | Alliance Access - El Jadida | Consult Ai Fintech Hackathon on Alliance Access - El Jadida | Consulting, Formation & Travail.",
+              "url": "https://alliance-access.com/ai-fintech-hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:53.253650+00:00",
+              "provenance": "Live official source",
+              "excerpt_abbreviated": true
+            }
+          ],
+          "discovered_via": "official organizer directory"
+        },
+        {
+          "id": "live-5806f6e191fcecf340b91ae0",
+          "title": "Hack THE Intelligence",
+          "url": "https://aisec.uca.ma/hackathon/index.html",
+          "deadline": null,
+          "deadline_status": "UNKNOWN",
+          "eligibility": "Needs review",
+          "provenance": "Live official source",
+          "recommendation": "VERIFY",
+          "cost": null,
+          "sources": [
+            {
+              "url": "https://aisec.uca.ma/hackathon/index.html",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:53.251246+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "claims": [
+            {
+              "field": "source excerpt",
+              "text": "AISEC 2027 The future rises from Sahara dunes 0% Home About Jury Tracks Participate Register Now Hack THE Intelligence As part of the AISEC International",
+              "url": "https://aisec.uca.ma/hackathon/index.html",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:45:53.251246+00:00",
+              "provenance": "Live official source",
+              "excerpt_abbreviated": true
+            }
+          ],
+          "discovered_via": "official organizer directory"
+        }
+      ]
+    },
+    {
+      "query": "Verify the official Morocco hackathon registration deadline.",
+      "status": "completed",
+      "mode": "source",
+      "elapsed_ms": 6660,
+      "inference": "local model + deterministic verification",
+      "inference_details": {
+        "provider": "local",
+        "model": "SmolLM2-135M-Instruct",
+        "attempts": [
+          {
+            "provider": "local",
+            "state": "success"
+          }
+        ],
+        "fallbacks": [],
+        "cost_usd": 0,
+        "token_usage": {},
+        "live_verified": false,
+        "latency_ms": 1235
+      },
+      "evidence_assist": {
+        "status": "disabled",
+        "provider": null,
+        "model": null,
+        "attempts": [],
+        "live_verified": false,
+        "advisory_only": true,
+        "cost_usd": null,
+        "latency_ms": 0
+      },
+      "research_stats": {
+        "retrieved_count": 2,
+        "verified_count": 3,
+        "candidate_count": 1,
+        "diagnostics": [
+          "Evidence categorization: disabled; validated source fields, dates and conflicts are unchanged."
+        ]
+      },
+      "discovery_sources": null,
+      "discovery_failures": null,
+      "discovery_transport": null,
+      "search_stats": null,
+      "excluded_count": 0,
+      "error": null,
+      "source_url": "https://aicommunitydays.ai/hackathon/morocco",
+      "research_outcome": {
+        "status": "verified",
+        "label": "Verified open opportunities",
+        "detail": "1 open application window(s) supported by publisher evidence; eligibility or coverage can still be incomplete.",
+        "verified_open_count": 1
+      },
+      "results": [
+        {
+          "id": "live-e6913c58e4e167881ae9aee1",
+          "title": "AICD Global Hackathon 2027 — Morocco",
+          "url": "https://aicommunitydays.ai/hackathon/morocco",
+          "deadline": "2027-01-05T23:59:00+01:00",
+          "deadline_status": "OPEN",
+          "eligibility": "Needs review",
+          "provenance": "Live official source",
+          "recommendation": "VERIFY",
+          "cost": "No participation fee reported by organizer.",
+          "sources": [
+            {
+              "url": "https://aicommunitydays.ai/hackathon/morocco",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:46:00.665778+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:46:02.852536+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "claims": [
+            {
+              "field": "deadline",
+              "text": "Call for teams Tue 1 Dec 2026 to Tue 5 Jan 2027",
+              "url": "https://aicommunitydays.ai/hackathon/morocco",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:46:00.665778+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "field": "deadline",
+              "text": "Tue 5 Jan 2027, 23:59 Paris | Call for teams closes",
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:46:02.852536+00:00",
+              "provenance": "Live official source"
+            },
+            {
+              "field": "cost",
+              "text": "2 to 5 people, no fee",
+              "url": "https://aicommunitydays.ai/hackathon",
+              "kind": "official organizer source",
+              "observed_on": "2026-12-18T17:46:02.852536+00:00",
+              "provenance": "Live official source"
+            }
+          ],
+          "discovered_via": "direct approved organizer URL"
+        }
+      ],
+      "uncertain_results": []
+    }
+  ],
+  "review": {
+    "status": "saved",
+    "local_only": true
+  }
+}

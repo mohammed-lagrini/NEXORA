@@ -1,0 +1,356 @@
+{
+  "chromium_version": "151.0.7922.34",
+  "checks": [
+    "Landing skip link moves focus to main",
+    "Landing CTA opens the real workspace",
+    "Captured the actual active research pipeline",
+    "Browser starts real research with evidence, usable tabs and report export",
+    "Saving and approving persist a local-only decision and checklist",
+    "Browser opportunity search, local text import and profile persistence",
+    "Watch demo plays an actual local browser recording",
+    "desktop: landing: heading, layout, labels and reduced motion",
+    "desktop: command-center: heading, layout, labels and reduced motion",
+    "desktop: agent-workspace: heading, layout, labels and reduced motion",
+    "desktop: opportunities: heading, layout, labels and reduced motion",
+    "desktop: decision-center: heading, layout, labels and reduced motion",
+    "desktop: knowledge-base: heading, layout, labels and reduced motion",
+    "desktop: history-and-plans: heading, layout, labels and reduced motion",
+    "desktop: new-research: heading, layout, labels and reduced motion",
+    "desktop: product-guide: heading, layout, labels and reduced motion",
+    "desktop: profile: heading, layout, labels and reduced motion",
+    "desktop: demo-video: heading, layout, labels and reduced motion",
+    "mobile: landing: heading, layout, labels and reduced motion",
+    "mobile: command-center: heading, layout, labels and reduced motion",
+    "mobile: agent-workspace: heading, layout, labels and reduced motion",
+    "mobile: opportunities: heading, layout, labels and reduced motion",
+    "mobile: decision-center: heading, layout, labels and reduced motion",
+    "mobile: knowledge-base: heading, layout, labels and reduced motion",
+    "mobile: history-and-plans: heading, layout, labels and reduced motion",
+    "mobile: new-research: heading, layout, labels and reduced motion",
+    "mobile: product-guide: heading, layout, labels and reduced motion",
+    "mobile: profile: heading, layout, labels and reduced motion",
+    "mobile: demo-video: heading, layout, labels and reduced motion",
+    "320, 768 and 1280 px: no horizontal overflow on four reference views"
+  ],
+  "timing": [
+    {
+      "route": "landing",
+      "viewport": 1672,
+      "heading_visible_ms": 225.22
+    },
+    {
+      "route": "#discover",
+      "viewport": 1672,
+      "heading_visible_ms": 43.11
+    },
+    {
+      "route": "#decision/cern-openlab-2027",
+      "viewport": 1672,
+      "heading_visible_ms": 25.75
+    },
+    {
+      "route": "#opportunities",
+      "viewport": 1672,
+      "heading_visible_ms": 45.24
+    },
+    {
+      "route": "#knowledge",
+      "viewport": 1672,
+      "heading_visible_ms": 27.14
+    },
+    {
+      "route": "#profile",
+      "viewport": 1672,
+      "heading_visible_ms": 19.36
+    },
+    {
+      "route": "landing",
+      "viewport": 1672,
+      "heading_visible_ms": 72.81
+    },
+    {
+      "route": "landing",
+      "viewport": 1672,
+      "heading_visible_ms": 102.04
+    },
+    {
+      "route": "#command",
+      "viewport": 1672,
+      "heading_visible_ms": 34.8
+    },
+    {
+      "route": "#agents",
+      "viewport": 1672,
+      "heading_visible_ms": 19.61
+    },
+    {
+      "route": "#opportunities",
+      "viewport": 1672,
+      "heading_visible_ms": 16.23
+    },
+    {
+      "route": "#decision/cern-openlab-2027",
+      "viewport": 1672,
+      "heading_visible_ms": 14.67
+    },
+    {
+      "route": "#knowledge",
+      "viewport": 1672,
+      "heading_visible_ms": 45.32
+    },
+    {
+      "route": "#plans",
+      "viewport": 1672,
+      "heading_visible_ms": 38.54
+    },
+    {
+      "route": "#discover",
+      "viewport": 1672,
+      "heading_visible_ms": 21.04
+    },
+    {
+      "route": "#docs",
+      "viewport": 1672,
+      "heading_visible_ms": 11.77
+    },
+    {
+      "route": "#profile",
+      "viewport": 1672,
+      "heading_visible_ms": 19.3
+    },
+    {
+      "route": "#demo",
+      "viewport": 1672,
+      "heading_visible_ms": 36.04
+    },
+    {
+      "route": "landing",
+      "viewport": 390,
+      "heading_visible_ms": 114.3
+    },
+    {
+      "route": "#command",
+      "viewport": 390,
+      "heading_visible_ms": 25.11
+    },
+    {
+      "route": "#agents",
+      "viewport": 390,
+      "heading_visible_ms": 25.27
+    },
+    {
+      "route": "#opportunities",
+      "viewport": 390,
+      "heading_visible_ms": 16.99
+    },
+    {
+      "route": "#decision/cern-openlab-2027",
+      "viewport": 390,
+      "heading_visible_ms": 10.69
+    },
+    {
+      "route": "#knowledge",
+      "viewport": 390,
+      "heading_visible_ms": 17.5
+    },
+    {
+      "route": "#plans",
+      "viewport": 390,
+      "heading_visible_ms": 22.01
+    },
+    {
+      "route": "#discover",
+      "viewport": 390,
+      "heading_visible_ms": 16.16
+    },
+    {
+      "route": "#docs",
+      "viewport": 390,
+      "heading_visible_ms": 8.09
+    },
+    {
+      "route": "#profile",
+      "viewport": 390,
+      "heading_visible_ms": 12.33
+    },
+    {
+      "route": "#demo",
+      "viewport": 390,
+      "heading_visible_ms": 21.45
+    },
+    {
+      "route": "landing",
+      "viewport": 320,
+      "heading_visible_ms": 91.54
+    },
+    {
+      "route": "#command",
+      "viewport": 320,
+      "heading_visible_ms": 27.93
+    },
+    {
+      "route": "#agents",
+      "viewport": 320,
+      "heading_visible_ms": 26.83
+    },
+    {
+      "route": "#decision/cern-openlab-2027",
+      "viewport": 320,
+      "heading_visible_ms": 17.0
+    },
+    {
+      "route": "landing",
+      "viewport": 768,
+      "heading_visible_ms": 88.4
+    },
+    {
+      "route": "#command",
+      "viewport": 768,
+      "heading_visible_ms": 38.94
+    },
+    {
+      "route": "#agents",
+      "viewport": 768,
+      "heading_visible_ms": 31.53
+    },
+    {
+      "route": "#decision/cern-openlab-2027",
+      "viewport": 768,
+      "heading_visible_ms": 18.37
+    },
+    {
+      "route": "landing",
+      "viewport": 1280,
+      "heading_visible_ms": 113.63
+    },
+    {
+      "route": "#command",
+      "viewport": 1280,
+      "heading_visible_ms": 44.61
+    },
+    {
+      "route": "#agents",
+      "viewport": 1280,
+      "heading_visible_ms": 30.21
+    },
+    {
+      "route": "#decision/cern-openlab-2027",
+      "viewport": 1280,
+      "heading_visible_ms": 17.37
+    }
+  ],
+  "geometry": {
+    "landing": {
+      ".marketing-nav": {
+        "x": 117,
+        "y": 0,
+        "width": 1438,
+        "height": 120
+      },
+      ".hero-copy": {
+        "x": 117,
+        "y": 156,
+        "width": 848.40625,
+        "height": 526.546875
+      },
+      ".hero-art": {
+        "x": 409.015625,
+        "y": 138.984375,
+        "width": 1304.15625,
+        "height": 793.0625
+      },
+      ".capabilities": {
+        "x": 93.59375,
+        "y": 735.546875,
+        "width": 1484.8125,
+        "height": 144.625
+      }
+    },
+    "command-center": {
+      ".sidebar": {
+        "x": 0,
+        "y": 0,
+        "width": 380.375,
+        "height": 941
+      },
+      ".topbar": {
+        "x": 380.375,
+        "y": 0,
+        "width": 1291.625,
+        "height": 100
+      },
+      ".greeting": {
+        "x": 425.375,
+        "y": 100,
+        "width": 1201.625,
+        "height": 185
+      },
+      ".metrics": {
+        "x": 425.375,
+        "y": 285,
+        "width": 1201.625,
+        "height": 181
+      },
+      ".duo": {
+        "x": 425.375,
+        "y": 500,
+        "width": 1201.625,
+        "height": 419.15625
+      },
+      ".home-lower": {
+        "x": 425.375,
+        "y": 948.15625,
+        "width": 1201.625,
+        "height": 203.53125
+      }
+    },
+    "agent-workspace": {
+      ".focus-top": {
+        "x": 42,
+        "y": 0,
+        "width": 1588,
+        "height": 116
+      },
+      ".timeline": {
+        "x": 42,
+        "y": 132,
+        "width": 794.265625,
+        "height": 706
+      },
+      ".pipeline-side": {
+        "x": 866.265625,
+        "y": 132,
+        "width": 763.734375,
+        "height": 706
+      }
+    },
+    "decision-center": {
+      ".focus-top": {
+        "x": 42,
+        "y": 0,
+        "width": 1588,
+        "height": 116
+      },
+      ".op-banner": {
+        "x": 42,
+        "y": 132,
+        "width": 1588,
+        "height": 165
+      },
+      ".op-tabs": {
+        "x": 42,
+        "y": 305,
+        "width": 1588,
+        "height": 68
+      },
+      ".op-layout": {
+        "x": 42,
+        "y": 373,
+        "width": 1588,
+        "height": 477
+      }
+    }
+  },
+  "no_browser_errors": true,
+  "no_unapproved_browser_network": true
+}

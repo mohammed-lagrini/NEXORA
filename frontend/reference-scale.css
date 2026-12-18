@@ -1,0 +1,98 @@
+/* Wide desktop geometry calibrated against the approved four-panel board.
+   Mobile keeps the independent responsive layout in style.css. */
+#main-content:focus{outline:none}
+@media (min-width:1400px){
+  :root:has(.app-shell,.focus-shell){font-size:22px;--r:22px}
+  .app-shell{grid-template-columns:22.75% minmax(0,1fr)}
+  .sidebar{gap:18px;padding:20px 27px 31px}
+  .sidebar .brand{gap:12px;margin:10px 20px 24px}
+  .sidebar .brand b{font-size:34px}
+  .sidebar .brand small{font-size:14px}
+  .sidebar .logo{width:67px;height:46px}
+  .side-links{gap:6px}
+  .side-link{padding:9px 25px;min-height:59px;border-radius:14px;gap:20px;font-size:1rem}
+  .sidebar .ico{height:24px;width:24px}
+  .sidebar-foot{margin-bottom:10px;padding-top:15px}
+  .sidebar-foot-label,.profile-link small{font-size:17px}
+  .profile-link{padding:18px;min-height:89px;gap:17px;border-radius:21px}
+  .avatar{width:51px;height:51px}
+  .topbar{height:100px;padding-inline:45px}
+  .topbar a:first-child{font-size:1.22rem}
+  .topbar a.search-bar{font-size:.8rem;min-width:380px;min-height:56px;padding-inline:23px;border-radius:34px}
+  .top-actions{gap:20px}.top-actions .ico{width:30px;height:30px}
+  .top-actions .icon-btn{height:62px;width:62px}
+  .body-pad{padding-inline:45px}
+  .greeting{min-height:185px;padding-top:22px}
+  .greeting h1{font-size:41px}
+  .greeting p,.greeting time{font-size:1rem}
+  .greeting::after{right:-12px;width:65%}
+  .metrics{gap:25px;margin-bottom:34px}
+  .metric{min-height:181px;padding:19px 23px}
+  .metric .value{gap:15px;margin-bottom:8px}
+  .metric .value strong{font-size:1.9rem}
+  .metric .ico{width:34px;height:34px}
+  .metric p{font-size:.97rem}.metric small{font-size:.8rem}
+  .duo{gap:27px}
+  .duo>.panel{min-height:355px}
+  .panel.pad{padding:25px 30px}
+  .panel-title{gap:13px;font-size:1.1rem}
+  .panel-title .ico,.run-head .ico{width:27px;height:27px}
+  .run-query{margin:9px 0 17px;font-size:1rem}
+  .progress{height:15px}
+  .mini-stages{gap:8px;margin-top:18px;font-size:1rem}
+  .stage-dot{width:30px;height:30px}
+  .stage-dot .ico{width:20px;height:20px}
+  .insight-list{gap:16px;font-size:.91rem}
+  .insight-list .ico{width:25px;height:25px}
+  .home-lower{margin-top:29px}
+  .focus-shell{max-width:1710px;padding-inline:42px}
+  .focus-top{gap:27px;margin-bottom:16px;min-height:116px}
+  .focus-top .back{width:60px;height:52px}
+  .focus-top .back .ico{width:30px;height:30px}
+  .focus-top h1{font-size:33px}
+  .focus-top .badge{padding:13px 23px;border-radius:23px}
+  .focus-top .btn{min-height:53px;padding-inline:20px;border-radius:20px}
+  .focus-top .buttons{gap:16px}
+  .tab{min-height:55px;padding:8px 23px;min-width:94px;font-size:1rem}
+  .run-tabs{padding:3px;gap:5px;border-radius:24px}
+  .pipeline-layout,.op-layout{gap:30px}
+  .pipeline-side{gap:24px;grid-template-rows:minmax(0,314px) minmax(0,368px)}
+  .pipeline-side .panel{min-height:0}
+  .timeline{padding:12px;min-height:706px;display:grid;grid-template-rows:repeat(5,minmax(0,1fr))}
+  .timeline::before{left:63px;top:57px;bottom:74px}
+  .timeline li{padding:17px 18px 15px 30px;grid-template-columns:45px minmax(0,1fr) auto;gap:30px}
+  .timeline .stage-dot{height:43px;width:43px;border-radius:50%;font-size:20px}
+  .timeline .stage-dot .ico{width:28px;height:28px}
+  .timeline h3{font-size:1.15rem}.timeline p{font-size:1rem}
+  .live-log{gap:8px;max-height:220px;font-size:.86rem}
+  .team-grid{gap:12px;margin-top:24px}
+  .team-role{min-height:143px;padding:15px 4px;border-radius:17px}
+  .team-role .ico.big,.orch .ico{width:37px;height:37px}
+  .team-role b{font-size:.92rem}.team-role small{font-size:.74rem}
+  .orch{margin-top:23px;padding:12px}
+  .op-banner{min-height:165px;padding:23px 42px;gap:33px;margin-bottom:8px}
+  .op-banner h2{font-size:40px;line-height:1.13}
+  .op-banner>.badge{margin-right:19%;padding:15px 21px;font-size:1.03rem;border-radius:18px}
+  .op-icon{width:111px;height:111px;border-radius:21px}
+  .op-icon .ico{width:65px;height:65px}
+  .op-tabs{min-height:68px;padding-left:25px}
+  .op-layout .op-detail{min-height:477px;padding:27px 39px}
+  .op-layout .op-detail .panel-title{font-size:1.23rem}
+  .op-detail p{margin-top:8px}
+  .info-list{gap:15px 24px;font-size:1rem;margin-top:22px}
+  .info-list dt .ico{width:32px;height:32px}
+  .fit-list{gap:12px;margin:18px 0 23px}
+  .fit-row{font-size:.98rem;gap:16px}
+  .reco{padding:17px 19px;margin-top:22px;border-radius:18px;gap:15px}
+  .reco .ico{width:33px;height:33px}
+  .reco p{font-size:1rem}
+}
+.demo-screen{margin-top:28px}
+.demo-screen h1{margin:8px 0}
+.demo-screen p{max-width:70ch;color:var(--muted)}
+.demo-screen video{display:block;max-width:100%;width:min(100%,1100px);aspect-ratio:16/9;margin:20px auto;border:1px solid var(--line);border-radius:14px;background:#080910}
+@media(min-width:1400px){
+ .topbar>div:first-child>a{font-size:1.57rem;font-weight:760}
+ .duo>.panel{min-height:367px}
+ .op-detail .info-list dd{overflow-wrap:anywhere}
+}
