@@ -1,16 +1,45 @@
-# Team contribution disclosure | draft for human confirmation
+# NEXORA — Team Contribution Statement
 
-**Human product direction confirmed:** Mohammed Lagrini supplied the product mission, procurement and privacy boundaries, acceptance criteria, and approved design reference. This entry does not assert who originally created the supplied reference or that Mohammed wrote code, performed tests, measured benchmark timings, or recorded the video.
+**Competition:** HETIC 2026 — AI Agents for Founders Challenge  
+**Project:** NEXORA V1.0.3
 
-**Other human contributions:** Not confirmed. Before entry, each actual teammate should add their name, enrolled-student status (verified privately), deliverables and actual contribution. Do not claim anyone's participation, hours, implementation or review without confirmation. Teams must have two to four eligible human members; naming an AI tool does not fill a slot.
+## Human Team Members
 
-**AI-assisted engineering:** OpenAI ChatGPT/Dot and delegated AI coding assistance were used to interpret the engineering brief, implement and test software, research organizer rules, and draft documentation. AI coding and writing are development assistance, not human team work. Consult the release AI disclosure and test reports for exact runtime models, tools and validated results.
+### Mohammed Lagrini
 
-**Generated and third-party content:** Identify every generated or adapted asset, model, dataset, package and template in the final asset credits, model disclosure and dependency manifests. Keep the supplied design reference private unless its rights permit republication. Do not include unrelated personal data, credentials or proprietary company source.
+**Role:** Project Lead & Product Architect  
+**Status:** University Student — Université Chouaib Doukkali
 
-## Confirmation record (complete before submission)
+**Contributions:**
 
-| Actual team member | Enrollment/eligibility confirmed privately? | Work personally completed | Evidence and approval to be credited |
-| --- | --- | --- | --- |
-| Mohammed Lagrini | Pending team/self-confirmation | Product direction and supplied acceptance criteria | Confirm before entry |
-| Additional eligible team member(s) | Pending | Not asserted | Pending |
+- Product vision and strategic direction.
+- System architecture and technical requirements.
+- UI/UX direction and design approval.
+- AI-assisted engineering coordination.
+- Technical problem identification and debugging coordination.
+- Hands-on application testing and validation.
+- Groq inference and official-source verification testing.
+- GitHub release management and hackathon submission.
+
+### Abdelah El Jorzi
+
+**Role:** Technical Reviewer & QA Contributor  
+**Status:** University Student — Université Chouaib Doukkali
+
+**Contributions:**
+
+- Source code review and technical evaluation.
+- Collaborative application testing.
+- Quality assurance and validation alongside the project lead.
+- Assistance in organizing the AI-assisted development workflow.
+- Collaboration on the technical review of NEXORA.
+
+## AI-Assisted Engineering
+
+OpenAI ChatGPT Plus, OpenAI Dot, and delegated AI coding agents assisted the human team with engineering, implementation, debugging, documentation, testing, and media production.
+
+AI tools are development assistants, not human team members.
+
+The project followed a human-led, AI-assisted development methodology.
+
+For detailed model usage, development tools, and runtime configuration, refer to `docs/AI_DISCLOSURE.md`.
